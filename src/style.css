@@ -70,3 +70,9 @@ h1 span { font-size: clamp(14px, 1.6vw, 20px); color: var(--blue); letter-spacin
 
 }
 @media (prefers-reduced-motion: reduce) { :root { scroll-behavior: auto; } }
+
+.project-filters { display: flex; gap: 8px; }
+.project-filters button { padding: 7px 20px; border: 1px solid var(--line); border-radius: 6px; font: inherit; color: var(--ink); background: transparent; cursor: pointer; }
+.project-filters button[aria-pressed="true"] { color: #0c1728; background: var(--blue); }
+.project-filters button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+.result-count { margin-top: 12px; font-size: .9rem; }

@@ -41,21 +41,20 @@
 
     <section id="projects" aria-labelledby="projects-title">
       <h2 id="projects-title">Projects</h2>
-      <article class="project">
-        <div><small>개인 작업</small><h3>포트폴리오 페이지</h3></div>
-        <div><p>제가 배우는 기술과 참여한 프로젝트를 소개하는 개인 웹사이트입니다. 화면 구성을 기획하고 섹션 이동과 반응형 레이아웃을 구현했습니다.</p>
-          <a class="project-link" href="https://github.com/LeeSanghyun1230/LeeSanghyun1230.github.io" aria-label="포트폴리오 페이지 프로젝트 보기">프로젝트 보기</a></div>
-      </article>
-      <article class="project">
-        <div><small>팀 프로젝트</small><h3>Catch Recycling Game</h3></div>
-        <div class="game-shots">
-          <img src="/art/game-quiz.png" loading="lazy" alt="분리수거 부활 퀴즈 화면">
-          <img src="/art/game-play.png" loading="lazy" alt="떨어지는 재활용품을 수거하는 게임 화면">
-          <img src="/art/game-choose.png" loading="lazy" alt="쓰레기 종류별 캐릭터 선택 화면">
-        </div>
-        <div class="game-description"><p>15조 엔트리 팀원들과 만든 Java 게임입니다. 게임 개발에 필요한 기술을 조사하고 팀원들과 함께 게임 코드를 작성했습니다.</p>
-          <a class="project-link" href="https://github.com/LeeSanghyun1230/Catch-Recycling-Game" aria-label="캐치 리사이클링 게임 프로젝트 보기">프로젝트 보기</a></div>
-      </article>
+      <div class="project-filters" role="group" aria-label="프로젝트 분류">
+        <button type="button" data-category="전체">전체</button>
+        <button type="button" data-category="개인">개인</button>
+        <button type="button" data-category="팀">팀</button>
+      </div>
+      <p class="result-count" role="status"></p>
+      <div class="project-list"></div>
+      <template>
+        <article class="project">
+          <div><small></small><h3></h3></div>
+          <div class="game-shots"></div>
+          <div class="game-description"><p></p><a class="project-link">프로젝트 보기</a></div>
+        </article>
+      </template>
     </section>
 
     <section id="activities" aria-labelledby="activities-title">

@@ -1,3 +1,8 @@
+import { ProjectCatalog, projects } from './project-catalog.js'
+import { ProjectView } from './project-view.js'
+
+new ProjectView(document.querySelector('#projects'), new ProjectCatalog(projects))
+
 // 화면 위쪽에 도달한 섹션에 맞춰 메뉴의 밑줄을 옮긴다.
 const sections = document.querySelectorAll('main section')
 const links = document.querySelectorAll('nav a')
