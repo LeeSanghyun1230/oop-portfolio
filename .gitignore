@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.DS_Store
+.env
+*.local
+_site
+.jekyll
+.jekyll-metadata
+.bundle
+.sass-cache
+Gemfile
+Gemfile.lock
